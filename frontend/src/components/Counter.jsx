@@ -89,8 +89,6 @@ const Counter = () => {
               start={1}
               end={898}
               duration={3}
-              enableScrollSpy={true}
-              scrollSpyOnce={false}
             />
             <span>K</span>
           </div>
@@ -102,8 +100,6 @@ const Counter = () => {
               start={1}
               end={298}
               duration={3}
-              enableScrollSpy={true}
-              scrollSpyOnce={false}
               suffix="+"
             />
           </div>
@@ -115,8 +111,6 @@ const Counter = () => {
               start={1}
               end={20000}
               duration={3}
-              enableScrollSpy={true}
-              scrollSpyOnce={false}
               suffix="+"
             />
           </div>

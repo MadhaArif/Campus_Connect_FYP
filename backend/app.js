@@ -8,6 +8,7 @@ import companyRoutes from "./routes/companyRoutes.js";
 import jobRoutes from "./routes/jobRoutes.js";
 import recommendationRoutes from "./routes/recommendationRoutes.js";
 import notificationRoutes from "./routes/notificationRoutes.js";
+import chatRoutes from "./routes/chatRoutes.js";
 import Cloudinary from "./src/utils/cloudinary.js";
 
 const app = express();
@@ -28,6 +29,7 @@ app.use("/company", companyRoutes);
 app.use("/job", jobRoutes);
 app.use("/recommendation", recommendationRoutes);
 app.use("/notification", notificationRoutes);
+app.use("/chat", chatRoutes);
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
